@@ -2,4 +2,5 @@ starlette
 uvicorn
 python-multipart
 requests
-numpy
+numpy==1.26.4
+fastapi
